@@ -1,0 +1,16 @@
+{
+  "build": "x5eb-9b0ccf",
+  "stack": [
+    "javascript",
+    "ruby",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 577,
+  "rev": "prny-834c"
+}
+# ptgb9h
