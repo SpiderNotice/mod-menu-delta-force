@@ -1,0 +1,18 @@
+[project]
+name = "mod-menu-delta-force"
+version = "0.3.0"
+description = "Sample preset printer for Delta Force"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+mod-menu-delta-force = "mod_menu_delta_force.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# jkw2-d4f8
+# 5ymzh6
